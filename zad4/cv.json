@@ -1,0 +1,63 @@
+{
+  "doswiadczenie": [
+    {
+      "stanowisko": "Praktykant Frontend Developer – Software House XYZ",
+      "okres": "Lipiec 2025 – Wrzesień 2025 | Praca zdalna",
+      "obowiazki": [
+        "Tworzenie oraz modyfikacja podstron informacyjnych w oparciu o semantyczny HTML5 i nowoczesny CSS.",
+        "Współpraca z zespołem projektowym przy wdrażaniu makiet graficznych oraz dbanie o dostępność (WCAG).",
+        "Testowanie aplikacji na różnych przeglądarkach i urządzeniach mobilnych, raportowanie błędów w systemie Jira.",
+        "Codzienna praca z systemem kontroli wersji Git (branching, pull requesty, code review)."
+      ]
+    },
+    {
+      "stanowisko": "Członek i Wolontariusz – Studenckie Koło Naukowe Informatyków",
+      "okres": "Październik 2024 – Obecnie | Uczelnia",
+      "obowiazki": [
+        "Współorganizacja uczelnianych warsztatów z podstaw tworzenia stron WWW oraz obsługi Gita dla studentów I roku.",
+        "Udział w hackathonach programistycznych oraz wspólne rozwijanie wewnętrznych narzędzi koła."
+      ]
+    }
+  ],
+  "projekty": [
+    {
+      "nazwa": "Portfolio i CV w HTML5",
+      "opis": "Przejrzysta strona wizytówka zbudowana w czystym HTML5 z naciskiem na semantykę i dostępność.",
+      "link": "https://github.com/wzielinski78163/moje-cv",
+      "linkTekst": "Repozytorium GitHub"
+    },
+    {
+      "nazwa": "Aplikacja do zarządzania zadaniami (To-Do List)",
+      "opis": "Prosty menedżer zadań umożliwiający dodawanie, oznaczanie jako wykonane oraz filtrowanie obowiązków. Wykorzystane technologie: HTML5, CSS3, JavaScript (LocalStorage)."
+    },
+    {
+      "nazwa": "Analizator wydatków domowych",
+      "opis": "Aplikacja konsolowa napisana w języku Python, pozwalająca na kategoryzację wydatków i generowanie miesięcznych podsumowań z plików CSV."
+    }
+  ],
+  "umiejetnosci": {
+    "technologie": [
+      { "kategoria": "Technologie webowe", "opis": "HTML5 (semantyka, formularze, dostępność), podstawy CSS3 oraz JavaScript (ES6+)." },
+      { "kategoria": "Programowanie ogólne", "opis": "podstawy Python oraz C++." },
+      { "kategoria": "Narzędzia deweloperskie", "opis": "Git, GitHub, Visual Studio Code, podstawy terminala Linux." },
+      { "kategoria": "Bazy danych", "opis": "podstawy języka SQL (zapytania SELECT, JOIN, tworzenie tabel)." }
+    ],
+    "miekkie": [
+      "Umiejętność pracy w zespole i otwartość na konstruktywny feedback (code review).",
+      "Dobra organizacja czasu pracy oraz samodzielność w rozwiązywaniu problemów technicznych.",
+      "Szybkie przyswajanie nowych technologii i narzędzi."
+    ]
+  },
+  "wyksztalcenie": [
+    {
+      "szkola": "Politechnika",
+      "opis": "Kierunek: Informatyka, studia inżynierskie (2023 – obecnie)",
+      "szczegoly": "Wybrane przedmioty: Technologie internetowe, Inżynieria oprogramowania, Bazy danych, Algorytmy i struktury danych."
+    },
+    {
+      "szkola": "Liceum Ogólnokształcące nr 1",
+      "opis": "profil matematyczno-fizyczno-informatyczny (2019 – 2023)",
+      "szczegoly": "Matura rozszerzona z matematyki, informatyki oraz języka angielskiego."
+    }
+  ]
+}
