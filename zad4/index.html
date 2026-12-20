@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV – Jan Kowalski | Junior Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="cv-header">
+      <div class="header-top">
+        <div>
+          <h1>Jan Kowalski</h1>
+          <p class="subtitle"><strong>Student informatyki i początkujący programista webowy</strong></p>
+        </div>
+        <button id="theme-toggle" class="action-btn" type="button">Tryb ciemny</button>
+      </div>
+      <p class="bio">
+        Ambitny student III roku informatyki z pasją do tworzenia nowoczesnych, dostępnych i wydajnych aplikacji internetowych. 
+        Szukam możliwości zdobycia dalszego doświadczenia komercyjnego jako stażysta lub Junior Frontend Developer, 
+        gdzie będę mógł rozwijać swoje umiejętności pracy w zespole i pisać czysty, semantyczny kod.
+      </p>
+      <nav aria-label="Nawigacja po sekcjach CV">
+        <ul class="nav-list">
+          <li><a href="#doswiadczenie">Doświadczenie</a></li>
+          <li><a href="#projekty">Projekty</a></li>
+          <li><a href="#umiejetnosci">Umiejętności</a></li>
+          <li><a href="#wyksztalcenie">Wykształcenie</a></li>
+          <li><a href="#dodatkowe">Języki i pasje</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div id="status-message" class="status-message" role="status" aria-live="polite">
+      Ładowanie danych CV...
+    </div>
+
+    <section id="doswiadczenie">
+      <h2>Doświadczenie zawodowe i działalność</h2>
+      <div id="doswiadczenie-container"></div>
+    </section>
+
+    <section id="projekty">
+      <h2>Wybrane projekty</h2>
+      <ul id="projekty-list" class="projects-grid"></ul>
+    </section>
+
+    <section id="umiejetnosci">
+      <h2>Umiejętności</h2>
+      <h3>Technologie i narzędzia</h3>
+      <ul id="skills-list" class="skills"></ul>
+      <h3>Kompetencje miękkie</h3>
+      <ul id="soft-skills-list" class="soft-skills"></ul>
+    </section>
+
+    <section id="wyksztalcenie">
+      <h2>Wykształcenie</h2>
+      <ol id="wyksztalcenie-list" class="education-list"></ol>
+    </section>
+
+    <section id="dodatkowe">
+      <h2>Języki obce i zainteresowania</h2>
+      <button id="toggle-extra" class="secondary-btn" type="button" aria-expanded="true" aria-controls="extra-details">
+        Ukryj szczegóły
+      </button>
+      <div id="extra-details">
+        <ul class="extra-list">
+          <li><strong>Język polski:</strong> ojczysty</li>
+          <li><strong>Język angielski:</strong> poziom B2 (swobodne czytanie dokumentacji technicznej oraz komunikacja w zespole)</li>
+          <li><strong>Zainteresowania:</strong> dostępność cyfrowa (a11y), technologie open-source, biegi długodystansowe, literatura science-fiction.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer id="kontakt" class="cv-footer">
+      <h2>Kontakt i profile</h2>
+      <ul class="contact-grid">
+        <li>E-mail: <a href="mailto:jan.kowalski@example.com">jan.kowalski@example.com</a></li>
+        <li>Telefon: <a href="tel:+48123456789">+48 123 456 789</a></li>
+        <li>GitHub: <a href="https://github.com/wzielinski78163" target="_blank" rel="noopener noreferrer">github.com/wzielinski78163</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/jan-kowalski</a></li>
+      </ul>
+      <p class="rodo"><small>Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).</small></p>
+    </footer>
+  </main>
+</body>
+</html>
