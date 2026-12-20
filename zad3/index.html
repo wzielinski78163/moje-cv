@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV – Jan Kowalski | Junior Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="cv-header">
+      <div class="header-top">
+        <div>
+          <h1>Jan Kowalski</h1>
+          <p class="subtitle"><strong>Student informatyki i początkujący programista webowy</strong></p>
+        </div>
+        <button id="theme-toggle" class="action-btn" type="button">Tryb ciemny</button>
+      </div>
+      <p class="bio">
+        Ambitny student III roku informatyki z pasją do tworzenia nowoczesnych, dostępnych i wydajnych aplikacji internetowych. 
+        Szukam możliwości zdobycia dalszego doświadczenia komercyjnego jako stażysta lub Junior Frontend Developer, 
+        gdzie będę mógł rozwijać swoje umiejętności pracy w zespole i pisać czysty, semantyczny kod.
+      </p>
+      <nav aria-label="Nawigacja po sekcjach CV">
+        <ul class="nav-list">
+          <li><a href="#doswiadczenie">Doświadczenie</a></li>
+          <li><a href="#projekty">Projekty</a></li>
+          <li><a href="#umiejetnosci">Umiejętności</a></li>
+          <li><a href="#wyksztalcenie">Wykształcenie</a></li>
+          <li><a href="#dodatkowe">Języki i pasje</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="doswiadczenie">
+      <h2>Doświadczenie zawodowe i działalność</h2>
+      
+      <article class="job-item">
+        <h3>Praktykant Frontend Developer – Software House XYZ</h3>
+        <p class="meta"><em>Lipiec 2025 – Wrzesień 2025 | Praca zdalna</em></p>
+        <ul>
+          <li>Tworzenie oraz modyfikacja podstron informacyjnych w oparciu o semantyczny HTML5 i nowoczesny CSS.</li>
+          <li>Współpraca z zespołem projektowym przy wdrażaniu makiet graficznych oraz dbanie o dostępność (WCAG).</li>
+          <li>Testowanie aplikacji na różnych przeglądarkach i urządzeniach mobilnych, raportowanie błędów w systemie Jira.</li>
+          <li>Codzienna praca z systemem kontroli wersji Git (branching, pull requesty, code review).</li>
+        </ul>
+      </article>
+
+      <article class="job-item">
+        <h3>Członek i Wolontariusz – Studenckie Koło Naukowe Informatyków</h3>
+        <p class="meta"><em>Październik 2024 – Obecnie | Uczelnia</em></p>
+        <ul>
+          <li>Współorganizacja uczelnianych warsztatów z podstaw tworzenia stron WWW oraz obsługi Gita dla studentów I roku.</li>
+          <li>Udział w hackathonach programistycznych oraz wspólne rozwijanie wewnętrznych narzędzi koła.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projekty">
+      <h2>Wybrane projekty</h2>
+      <ul class="projects-grid">
+        <li>
+          <strong>Portfolio i CV w HTML5</strong> – przejrzysta strona wizytówka zbudowana w czystym HTML5 z naciskiem na semantykę i dostępność. 
+          Kod źródłowy: <a href="https://github.com/wzielinski78163/moje-cv" target="_blank" rel="noopener noreferrer">Repozytorium GitHub</a>.
+        </li>
+        <li>
+          <strong>Aplikacja do zarządzania zadaniami (To-Do List)</strong> – prosty menedżer zadań umożliwiający dodawanie, oznaczanie jako wykonane oraz filtrowanie obowiązków. 
+          Wykorzystane technologie: HTML5, CSS3, JavaScript (LocalStorage).
+        </li>
+        <li>
+          <strong>Analizator wydatków domowych</strong> – aplikacja konsolowa napisana w języku Python, pozwalająca na kategoryzację wydatków i generowanie miesięcznych podsumowań z plików CSV.
+        </li>
+      </ul>
+    </section>
+
+    <section id="umiejetnosci">
+      <h2>Umiejętności</h2>
+      
+      <h3>Technologie i narzędzia</h3>
+      <ul class="skills">
+        <li><strong>Technologie webowe:</strong> HTML5 (semantyka, formularze, dostępność), podstawy CSS3 oraz JavaScript (ES6+).</li>
+        <li><strong>Programowanie ogólne:</strong> podstawy Python oraz C++.</li>
+        <li><strong>Narzędzia deweloperskie:</strong> Git, GitHub, Visual Studio Code, podstawy terminala Linux.</li>
+        <li><strong>Bazy danych:</strong> podstawy języka SQL (zapytania SELECT, JOIN, tworzenie tabel).</li>
+      </ul>
+
+      <h3>Kompetencje miękkie</h3>
+      <ul class="soft-skills">
+        <li>Umiejętność pracy w zespole i otwartość na konstruktywny feedback (code review).</li>
+        <li>Dobra organizacja czasu pracy oraz samodzielność w rozwiązywaniu problemów technicznych.</li>
+        <li>Szybkie przyswajanie nowych technologii i narzędzi.</li>
+      </ul>
+    </section>
+
+    <section id="wyksztalcenie">
+      <h2>Wykształcenie</h2>
+      <ol class="education-list">
+        <li>
+          <strong>Politechnika</strong> – Kierunek: Informatyka, studia inżynierskie (2023 – obecnie)<br>
+          <em>Wybrane przedmioty:</em> Technologie internetowe, Inżynieria oprogramowania, Bazy danych, Algorytmy i struktury danych.
+        </li>
+        <li>
+          <strong>Liceum Ogólnokształcące nr 1</strong> – profil matematyczno-fizyczno-informatyczny (2019 – 2023)<br>
+          Matura rozszerzona z matematyki, informatyki oraz języka angielskiego.
+        </li>
+      </ol>
+    </section>
+
+    <section id="dodatkowe">
+      <h2>Języki obce i zainteresowania</h2>
+      <button id="toggle-extra" class="secondary-btn" type="button" aria-expanded="true" aria-controls="extra-details">
+        Ukryj szczegóły
+      </button>
+      <div id="extra-details">
+        <ul class="extra-list">
+          <li><strong>Język polski:</strong> ojczysty</li>
+          <li><strong>Język angielski:</strong> poziom B2 (swobodne czytanie dokumentacji technicznej oraz komunikacja w zespole)</li>
+          <li><strong>Zainteresowania:</strong> dostępność cyfrowa (a11y), technologie open-source, biegi długodystansowe, literatura science-fiction.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer id="kontakt" class="cv-footer">
+      <h2>Kontakt i profile</h2>
+      <ul class="contact-grid">
+        <li>E-mail: <a href="mailto:jan.kowalski@example.com">jan.kowalski@example.com</a></li>
+        <li>Telefon: <a href="tel:+48123456789">+48 123 456 789</a></li>
+        <li>GitHub: <a href="https://github.com/wzielinski78163" target="_blank" rel="noopener noreferrer">github.com/wzielinski78163</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/jan-kowalski</a></li>
+      </ul>
+      <p class="rodo"><small>Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).</small></p>
+    </footer>
+  </main>
+</body>
+</html>
